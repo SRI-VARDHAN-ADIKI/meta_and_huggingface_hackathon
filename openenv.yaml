@@ -1,0 +1,3 @@
+name: winning-env
+version: 1.0
+tasks: [email,data,code]

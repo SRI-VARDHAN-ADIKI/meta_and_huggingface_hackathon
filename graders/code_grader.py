@@ -1,0 +1,1 @@
+def grade(x): return 1.0 if 'fix' in x.lower() else 0.3
